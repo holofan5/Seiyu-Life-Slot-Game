@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>声優人生スロット バナー</title>
+<meta property="og:title" content="声優人生スロット">
+<meta property="og:image" content="https://holofan5.github.io/Seiyu-Life-Slot-Game/banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a game's promo poster on a night stage, short and bright
+   IDEA: the banner is the ticket you tap to enter the game
+   PICTURE: the banner itself, full width, lifting and glowing under the finger
+   COLOUR and TYPE: fixed night navy, gold for the title and press, Zen Kaku Gothic New
+   LAYOUT: banner first, a tap hint under it, then the embed code with Copy */
+:root{color-scheme:dark;--bg:#070b1f;--panel:#0e1433;--line:#2a3266;--ink:#eef0ff;--mute:#9aa3d6;--gold:#f6c860;--gold2:#ffe7a6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#1b2160 0%,transparent 60%),var(--bg);color:var(--ink);font:16px/1.6 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+main{max-width:1120px;margin:0 auto;padding:clamp(20px,4vw,48px) max(4vw,14px) 56px}
+h1{font-size:clamp(22px,3.2vw,32px);line-height:1.15;margin:0 0 6px;font-weight:900;text-wrap:balance}
+.lead{margin:0 0 22px;color:var(--mute);font-size:15px}
+.ticket{display:block;border-radius:18px;overflow:hidden;position:relative;outline-offset:6px;
+  box-shadow:0 0 0 1px #3a3f86,0 18px 50px -12px #000c,0 0 40px -8px #7a5cff66;
+  transition:transform .25s ease,box-shadow .25s ease;-webkit-tap-highlight-color:transparent}
+.ticket img{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.ticket::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,#ffffff22 50%,transparent 60%);transform:translateX(-120%);pointer-events:none}
+.ticket:hover{transform:translateY(-3px);box-shadow:0 0 0 2px var(--gold),0 24px 60px -12px #000d,0 0 60px -6px #f6c86077}
+.ticket:hover::after{animation:shine 1s ease}
+.ticket:active{transform:scale(.985)}
+.ticket:focus-visible{outline:3px solid var(--gold)}
+@keyframes shine{to{transform:translateX(120%)}}
+.hint{display:flex;align-items:center;justify-content:center;gap:10px;margin:16px 0 0;color:var(--gold2);font-weight:700;font-size:15px;text-align:center;flex-wrap:wrap}
+.hint svg{flex:none}
+.go{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 22px;border-radius:999px;background:linear-gradient(180deg,#ff5a6e,#d81f45);color:#fff;font-weight:900;text-decoration:none;box-shadow:0 0 0 2px #ffd36b inset,0 6px 20px -6px #ff3b5c99}
+.go:hover{filter:brightness(1.08)}
+.go:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.row{display:flex;justify-content:center;margin-top:14px}
+.acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:520px;margin:14px auto 0}
+.act{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:12px;font:900 15px "Zen Kaku Gothic New",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.act:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.act:active{transform:translateY(2px)}
+.xb{background:#000;color:#fff;border:1.5px solid #4a5068}
+.sv{border:0;color:#2c1d00;background:linear-gradient(180deg,#ffe68f,#e5ac3c);box-shadow:0 3px 0 #8a5a10}
+.sv:disabled{opacity:.6;cursor:default}
+[hidden]{display:none!important}
+.acts:has(.sv[hidden]){grid-template-columns:minmax(0,1fr)}
+.msg{min-height:1.5em;margin:10px 0 0;text-align:center;color:var(--gold2);font-weight:700;font-size:14px}
+section{margin-top:40px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,3vw,26px)}
+h2{font-size:18px;margin:0 0 4px;font-weight:900}
+section p{margin:0 0 14px;color:var(--mute);font-size:14px}
+.snip{margin-top:22px}
+.snip:first-child{margin-top:6px}
+h3{font-size:16px;margin:0 0 2px;font-weight:900;color:var(--gold2)}
+.snip>p{margin:0 0 10px}
+.pv{background:#fff;color:#222;border-radius:12px 12px 0 0;padding:18px;font:16px/1.7 "Hiragino Sans","Noto Sans JP",system-ui,sans-serif;border:1px solid var(--line);border-bottom:0}
+.pv a{color:#1a5fd6}
+.pv img{display:block;max-width:100%;height:auto}
+.code{position:relative}
+.snip pre{border-radius:0 0 12px 12px}
+pre{margin:0;overflow-x:auto;background:#060920;border:1px solid var(--line);border-radius:12px;padding:16px;font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#cfd6ff;white-space:pre}
+.copy{position:absolute;top:8px;right:8px;min-height:36px;min-width:84px;padding:0 14px;border-radius:10px;border:1px solid var(--gold);background:#1a1d44;color:var(--gold2);font:700 14px "Zen Kaku Gothic New",sans-serif;cursor:pointer}
+.copy:hover{background:#262a5c}
+.copy:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:16px 0 0;font-size:14px}
+dt{color:var(--mute)}dd{margin:0;overflow-wrap:anywhere}
+dd a{color:var(--gold2)}
+.note{margin-top:22px;text-align:center;color:#6f78ad;font-size:13px}
+@media(max-width:600px){.ticket{border-radius:12px}.hint{font-size:14px}pre{font-size:12px;padding:14px;padding-top:52px}}
+@media(prefers-reduced-motion:reduce){.ticket,.ticket:hover,.ticket:active{transition:none;transform:none}.ticket:hover::after{animation:none}}
+</style>
+</head>
+<body>
+<main>
+  <h1>声優人生スロット</h1>
+  <p class="lead"><a href="./" style="color:var(--gold2)">ゲームのページへ</a>　生涯現役の確率 約5%。小学1年から80歳まで、1回転で1年進む声優人生シミュレーション。</p>
+
+  <a class="ticket" id="ticket" href="https://holofan5.github.io/Seiyu-Life-Slot-Game/" target="_blank" rel="noopener" aria-label="声優人生スロットを遊ぶ（ゲームを開く）">
+    <img src="banner.jpg" width="1920" height="1080" alt="声優人生スロット ― 同い年のライバル100,000人。生涯現役の確率 約5%。君は声優になれるか。スマホで遊べる・無料・登録なし">
+  </a>
+
+  <p class="hint">
+    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 11.2V5.5a2 2 0 1 1 4 0v4.3l3.9.7a2.6 2.6 0 0 1 2.1 2.9l-.7 5A3 3 0 0 1 15.3 21H11a3 3 0 0 1-2.4-1.2L5.2 15a1.6 1.6 0 0 1 2.4-2.1L9 14.3zM11 3.5a4 4 0 0 0-4 4 .9.9 0 0 1-1.8 0 5.8 5.8 0 0 1 11.6 0 .9.9 0 0 1-1.8 0 4 4 0 0 0-4-4z"/></svg>
+    バナーをタップするとゲームが開きます
+  </p>
+  <div class="row"><a class="go" href="https://holofan5.github.io/Seiyu-Life-Slot-Game/" target="_blank" rel="noopener">▶ 声優人生スロットで遊ぶ</a></div>
+  <div class="acts">
+    <a class="act xb" href="https://x.com/intent/post?text=%E5%A3%B0%E5%84%AA%E4%BA%BA%E7%94%9F%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88%EF%BD%9C%E7%94%9F%E6%B6%AF%E7%8F%BE%E5%BD%B9%E3%81%AE%E7%A2%BA%E7%8E%87%20%E7%B4%845%25%E3%80%82%E5%90%9B%E3%81%AF%E5%A3%B0%E5%84%AA%E3%81%AB%E3%81%AA%E3%82%8C%E3%82%8B%E3%81%8B%E3%80%82%0A%E5%B0%8F%E5%AD%A61%E5%B9%B4%E3%81%8B%E3%82%8980%E6%AD%B3%E3%81%BE%E3%81%A7%E3%80%811%E5%9B%9E%E8%BB%A2%EF%BC%9D1%E5%B9%B4%E3%81%AE%E5%A3%B0%E5%84%AA%E4%BA%BA%E7%94%9F%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%0A%23%E5%A3%B0%E5%84%AA%E4%BA%BA%E7%94%9F%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88&amp;url=https%3A%2F%2Fholofan5.github.io%2FSeiyu-Life-Slot-Game%2F" target="_blank" rel="noopener noreferrer"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Xでシェア</a>
+    <button class="act sv" id="save" type="button"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4l3.3 3.3V4a1 1 0 0 1 1-1zM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2z"/></svg>画像を保存</button>
+  </div>
+  <p class="msg" id="msg" role="status"></p>
+
+  <section aria-labelledby="emb">
+    <h2 id="emb">HTMLリンク</h2>
+    <p>ブログやサイトに貼るためのコードです。どれもタップするとゲームが開きます。見た目を選んで「コピー」してください。</p>
+    <div id="snips"></div>
+    <dl>
+      <dt>リンク先</dt><dd><a href="https://holofan5.github.io/Seiyu-Life-Slot-Game/" target="_blank" rel="noopener">https://holofan5.github.io/Seiyu-Life-Slot-Game/</a></dd>
+      <dt>画像サイズ</dt><dd>1920×1080（16:9）</dd>
+    </dl>
+  </section>
+
+  <p class="note">※バナー内の結果カードはプレイ例です。作品名・事務所名はすべて架空です。</p>
+</main>
+<script>
+{
+  const URL_ = "https://holofan5.github.io/Seiyu-Life-Slot-Game/";
+  const A = `href="${URL_}" target="_blank" rel="noopener"`;
+  const SNIPS = [
+    { title: "テキストリンク", note: "文章の中に置く、いちばんシンプルな形です。",
+      code: `<a ${A}>声優人生スロットで遊ぶ</a>` },
+    { title: "カード型リンク（画像なし）", note: "画像のアップロードは不要です。HTMLを貼れるブログならそのまま使えます。",
+      code: `<a ${A} style="display:block;max-width:520px;padding:18px 22px;border-radius:16px;background:#0b1233 linear-gradient(135deg,#0b1233 0%,#1c1652 100%);border:2px solid #b98bff;box-shadow:0 0 16px rgba(170,110,255,.45);color:#eef2ff;text-decoration:none;font-family:'Hiragino Sans','Noto Sans JP',sans-serif;line-height:1.5">
+  <span style="display:block;font-size:12px;font-weight:700;letter-spacing:.12em;color:#8fe6ff">VOICE ACTOR LIFE SLOT</span>
+  <span style="display:block;margin-top:2px;font-size:28px;font-weight:900;color:#ffd77a">声優人生スロット</span>
+  <span style="display:block;margin-top:4px;font-size:15px;font-weight:700">生涯現役の確率 約5%。君は声優になれるか。</span>
+  <span style="display:inline-block;margin-top:12px;padding:8px 22px;border-radius:999px;background:#d8263f;color:#fff;font-size:15px;font-weight:900;box-shadow:0 0 0 2px #ffd56b">▶ 遊ぶ</span>
+</a>` },
+    { title: "バナー画像リンク", note: "画像はこのサイトに置いてあるので、コピーしてそのまま貼れます。",
+      code: `<a ${A}>
+  <img src="${URL_}banner.jpg" width="1920" height="1080"
+       style="max-width:100%;height:auto;border-radius:12px"
+       alt="声優人生スロット ― 生涯現役の確率 約5%。君は声優になれるか。">
+</a>`, preview: (c) => c.replace(`src="${URL_}banner.jpg"`, 'src="banner.jpg"') },
+  ];
+  const box = document.getElementById("snips");
+  SNIPS.forEach((sn, i) => {
+    const el = document.createElement("div");
+    el.className = "snip";
+    el.innerHTML = `<h3></h3><p></p><div class="pv"></div><div class="code"><pre></pre><button class="copy" type="button">コピー</button></div>`;
+    el.querySelector("h3").textContent = sn.title;
+    el.querySelector("p").textContent = sn.note;
+    el.querySelector(".pv").innerHTML = sn.preview ? sn.preview(sn.code) : sn.code;
+    el.querySelector("pre").textContent = sn.code;
+    const pre = el.querySelector("pre"), b = el.querySelector(".copy");
+    let t;
+    b.addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(sn.code); b.textContent = "コピー済み"; }
+      catch (e) { const r = document.createRange(); r.selectNodeContents(pre); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); b.textContent = "選択しました"; }
+      clearTimeout(t); t = setTimeout(() => (b.textContent = "コピー"), 1800);
+    });
+    box.appendChild(el);
+  });
+  // 画像の保存（artifact の downloads 機能。使えない環境では長押しを案内）
+  const sv = document.getElementById("save");
+  const msg = document.getElementById("msg");
+  const HINT = "バナー画像を長押し（パソコンは右クリック）して保存できます";
+  let dl, png = null;
+  // ふつうのブラウザ（GitHub Pages など）では通常のダウンロードで保存
+  const NATIVE = { async save({ filename, data }) {
+    const u = URL.createObjectURL(data); const a = document.createElement("a");
+    a.href = u; a.download = filename; a.style.display = "none";
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 15000);
+    return { status: "saved" };
+  } };
+  const getDl = () => {
+    if (dl !== undefined) return Promise.resolve(dl);
+    const c = window.claude;
+    if (!c || typeof c.use !== "function") {
+      let top = false; try { top = window.self === window.top; } catch (e) { top = false; }
+      return Promise.resolve(top ? NATIVE : null);
+    }
+    return Promise.resolve().then(() => c.use("downloads")).catch(() => null).then((d) => (dl = d || null));
+  };
+  const noSave = (text) => { sv.hidden = true; msg.textContent = text || HINT; };
+  fetch("banner.png").then((r) => (r.ok ? r.blob() : null)).then((b) => { png = b; }).catch(() => {});
+  setTimeout(() => { getDl().then((d) => { if (!d) noSave(); }); }, 0);
+  sv.addEventListener("click", async () => {
+    msg.textContent = "";
+    const d = await getDl();
+    if (!d) return noSave();
+    if (!png) { try { const r = await fetch("banner.png"); png = r.ok ? await r.blob() : null; } catch (e) { png = null; } }
+    if (!png) { msg.textContent = "画像を読み込めませんでした。少し待ってからお試しください"; return; }
+    sv.disabled = true;
+    try {
+      const res = await d.save({ filename: "seiyu-life-slot-banner.png", data: png });
+      msg.textContent = res && res.status === "delivered" ? "送りました" : "保存しました";
+    } catch (err) {
+      const code = err && err.code;
+      if (code === "declined") msg.textContent = "保存をキャンセルしました";
+      else if (code === "rate_limited") msg.textContent = "少し待ってから、もう一度お試しください";
+      else if (code === "host_unavailable") noSave("このアプリでは保存できません。ブラウザかパソコンで開いてください");
+      else noSave();
+    }
+    sv.disabled = false;
+  });
+
+}
+</script>
+</body>
+</html>
